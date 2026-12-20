@@ -20,9 +20,9 @@ Linux desktop · CLI tools · OCR · Smart-home integrations
 
 ## What I work with
 
-**Languages & UI:** Python · Bash · C++ · QML · HTML/JavaScript  
-**Data & workflow:** SQLite · Git · GitHub · chezmoi · AI-assisted development  
-**Systems:** Linux · Arch · Hyprland · Omarchy · UniFi
+💻 **Languages & UI:** Python · Bash · C++ · QML · HTML/JavaScript  
+⚙️ **Data & workflow:** SQLite · Git · GitHub · chezmoi · AI-assisted development  
+🖥️ **Systems:** Linux · Arch · Hyprland · Omarchy · UniFi
 
 ## How I build
 
