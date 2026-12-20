@@ -1,28 +1,37 @@
-Hi there 👋
+<div align="center">
 
-• 🔭 I’m currently working on building practical Linux tools, desktop widgets, and automation scripts
-• 🌱 I’m currently learning Life, coding, and continuous improvement along the way
-• 🤝 I’m looking to collaborate on exciting teams and meaningful projects
-• 💬 Ask me about Linux customization (Hyprland/Omarchy), automation, or what I'm building next
+# Rune Balstad
 
-💡 Philosophy & Approach
+**Practical Linux tools, desktop widgets, and automation for everyday workflows.**
 
-I build software with AI in the open. I strongly believe that open source is a great vehicle for collaboration, learning, and improving the quality of what we create.
-Most of the tools I build are made to scratch my own itch and solve everyday problems—from Linux desktop widgets and smart-home/TV integrations to document scanning and CLI utilities. You are more than welcome to explore, fork, and reuse anything you find here—just keep in mind that these are hobby projects provided as-is without guaranteed support. 🤝 Feel free to open an issue if you have questions or ideas, and I'll chime in whenever time permits!
+Linux desktop · CLI tools · OCR · Smart-home integrations
 
-🛠️ Tech Stack & Interests
+</div>
 
-• Languages & UI: Python, Shell / Bash, QML (Qt), C++, HTML / JavaScript
-• Data & Dev Workflow: SQLite, Git, GitHub, AI-assisted development workflows, Dotfiles (chezmoi)
-• Systems & Environment: Linux (Arch / Hyprland / Omarchy), Home Networking (UniFi)
-• Focus: Automation, CLI utilities, desktop widgets, OCR/data parsing, and hardware/network integrations
+## Selected projects
 
-📌 Highlighted Projects
+| Project | What it does |
+|---|---|
+| [Skiftplan](https://github.com/runebalstad/skiftplan) | Shift calendar for Linux, Windows, Android, and iPhone with reminders and calendar sync. |
+| [scan-docs](https://github.com/runebalstad/scan-docs) | Turns paper documents into searchable PDFs with Norwegian/English OCR and privacy redaction. |
+| [omarchy-kai-dock](https://github.com/runebalstad/omarchy-kai-dock) | A full-featured desktop dock built with C++ and QML for Hyprland and Omarchy. |
+| [nav-feed-tracker](https://github.com/runebalstad/nav-feed-tracker) | Analyzes NAV job postings, locations, occupation codes, and requested skills. |
+| [Starlink-bypassMode-HomeNetworking](https://github.com/runebalstad/Starlink-bypassMode-HomeNetworking) | A practical guide for using Starlink Bypass Mode with UniFi hardware. |
 
-• [Skiftplan](https://github.com/runebalstad/skiftplan) — Shift calendar for Linux, Windows, Android and iPhone: which team works when, shift reminders and calendar sync. Version 1.0 released December 2026, download at [skiftplan.runeball.no](https://skiftplan.runeball.no).
-• [scan-docs](https://github.com/runebalstad/scan-docs) — CLI tool to scan paper documents into searchable PDFs (Norwegian + English OCR) with built-in privacy redaction.
-• [nav-feed-tracker](https://github.com/runebalstad/nav-feed-tracker) — Pulls job postings from NAV's open feed, filters on occupation codes and places, and counts the skills employers ask for.
-• [Starlink-bypassMode-HomeNetworking](https://github.com/runebalstad/Starlink-bypassMode-HomeNetworking) — Technical step-by-step networking guide for configuring Starlink Bypass Mode with UniFi hardware.
-• [omarchy-kai-dock](https://github.com/runebalstad/omarchy-kai-dock) — Full-featured desktop dock built with C++ and QML for Hyprland/Omarchy.
-• [packrat-yoinker](https://github.com/runebalstad/packrat-yoinker) — Python Discord bot for archiving and organizing channel media and forum threads.
-• [omarchy-tv-source](https://github.com/runebalstad/omarchy-tv-source) & [omarchy-sonos-sound](https://github.com/runebalstad/omarchy-sonos-sound) — Desktop bar widgets for controlling Samsung TV inputs and Sonos audio over the local network.
+## What I work with
+
+**Languages & UI:** Python · Bash · C++ · QML · HTML/JavaScript  
+**Data & workflow:** SQLite · Git · GitHub · chezmoi · AI-assisted development  
+**Systems:** Linux · Arch · Hyprland · Omarchy · UniFi
+
+## How I build
+
+I make open-source tools to solve practical problems, often starting with my own workflow. My projects range from Linux desktop utilities and CLI tools to OCR, networking, and local smart-home integrations. I use AI-assisted development openly and aim to make the results useful and reusable.
+
+## More projects
+
+- [packrat-yoinker](https://github.com/runebalstad/packrat-yoinker) — Archives and organizes Discord media and forum threads.
+- [omarchy-tv-source](https://github.com/runebalstad/omarchy-tv-source) — Controls Samsung TV inputs from the desktop.
+- [omarchy-sonos-sound](https://github.com/runebalstad/omarchy-sonos-sound) — Controls Sonos audio over the local network.
+
+Feel free to open an issue if you find something useful or have an idea.
