@@ -26,11 +26,15 @@ Linux desktop · CLI tools · OCR · Smart-home integrations
 
 ⚙️ **Data & workflow**
 
-[![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)](#) [![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)](#) [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](#) [![chezmoi](https://img.shields.io/badge/chezmoi-5B3A29?logoColor=white)](#) · AI-assisted development
+[![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)](#) [![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)](#) [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](#) [![chezmoi](https://img.shields.io/badge/chezmoi-5B3A29?logoColor=white)](#)
 
 🖥️ **Systems**
 
-[![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)](#) [![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?logo=archlinux&logoColor=white)](#) [![Hyprland](https://img.shields.io/badge/Hyprland-58E1FF?logoColor=black)](#) <img src="https://omarchy.org/brand/omarchy-logo.svg" alt="Omarchy" height="20" valign="middle"> **Omarchy** [![UniFi](https://img.shields.io/badge/UniFi-0559C9?logo=ubiquiti&logoColor=white)](#)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)](#) [![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?logo=archlinux&logoColor=white)](#) [![Hyprland](https://img.shields.io/badge/Hyprland-58E1FF?logoColor=black)](#) <img src="https://omarchy.org/brand/omarchy-logo.svg" alt="Omarchy" height="16" valign="middle"> **Omarchy** [![UniFi](https://img.shields.io/badge/UniFi-0559C9?logo=ubiquiti&logoColor=white)](#)
+
+🤖 **AI-assisted development**
+
+[![Claude](https://img.shields.io/badge/Claude-D97757?logo=anthropic&logoColor=white)](#) [![OpenCode](https://img.shields.io/badge/OpenCode-2D2D2D?logoColor=white)](#) [![Pi](https://img.shields.io/badge/Pi-7C3AED?logoColor=white)](#)
 
 ## How I build
 
