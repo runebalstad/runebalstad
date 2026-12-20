@@ -26,7 +26,7 @@ Linux desktop · CLI tools · OCR · Smart-home integrations
 
 ⚙️ **Data & workflow**
 
-[![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)](#) [![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)](#) [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](#) ![chezmoi](https://raw.githubusercontent.com/runebalstad/runebalstad/main/assets/chezmoi-badge.svg)
+[![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)](#) [![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)](#) [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](#) ![chezmoi](https://raw.githubusercontent.com/runebalstad/runebalstad/460fde8e1836552416b703ff4d90a9d90b0b7b2e/assets/chezmoi-badge.svg)
 
 🖥️ **Systems**
 
