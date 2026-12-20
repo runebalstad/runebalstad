@@ -30,7 +30,7 @@ Linux desktop · CLI tools · OCR · Smart-home integrations
 
 🖥️ **Systems**
 
-[![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)](#) [![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?logo=archlinux&logoColor=white)](#) [![Hyprland](https://img.shields.io/badge/Hyprland-58E1FF?logoColor=black)](#) <img src="https://omarchy.org/brand/omarchy-logo.svg" alt="Omarchy" height="16" valign="middle"> **Omarchy** [![UniFi](https://img.shields.io/badge/UniFi-0559C9?logo=ubiquiti&logoColor=white)](#)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)](#) [![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?logo=archlinux&logoColor=white)](#) [![Hyprland](https://img.shields.io/badge/Hyprland-58E1FF?logo=hyprland&logoColor=black)](#) <img src="https://omarchy.org/brand/omarchy-logo.svg" alt="Omarchy" height="16" valign="middle"> **Omarchy** [![UniFi](https://img.shields.io/badge/UniFi-0559C9?logo=ubiquiti&logoColor=white)](#)
 
 🤖 **AI-assisted development**
 
