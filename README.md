@@ -20,9 +20,17 @@ Linux desktop · CLI tools · OCR · Smart-home integrations
 
 ## What I work with
 
-💻 **Languages & UI:** Python · Bash · C++ · QML · HTML/JavaScript  
-⚙️ **Data & workflow:** SQLite · Git · GitHub · chezmoi · AI-assisted development  
-🖥️ **Systems:** Linux · Arch · Hyprland · Omarchy · UniFi
+💻 **Languages & UI**
+
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](#) [![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)](#) [![C%2B%2B](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)](#) [![QML](https://img.shields.io/badge/QML-41CD52?logo=qt&logoColor=white)](#) [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)](#)
+
+⚙️ **Data & workflow**
+
+[![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)](#) [![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)](#) [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](#) [![chezmoi](https://img.shields.io/badge/chezmoi-5B3A29?logoColor=white)](#) · AI-assisted development
+
+🖥️ **Systems**
+
+[![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)](#) [![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?logo=archlinux&logoColor=white)](#) [![Hyprland](https://img.shields.io/badge/Hyprland-58E1FF?logoColor=black)](#) <img src="https://omarchy.org/brand/omarchy-logo.svg" alt="Omarchy" height="20" valign="middle"> **Omarchy** [![UniFi](https://img.shields.io/badge/UniFi-0559C9?logo=ubiquiti&logoColor=white)](#)
 
 ## How I build
 
