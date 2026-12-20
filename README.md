@@ -30,11 +30,11 @@ Linux desktop · CLI tools · OCR · Smart-home integrations
 
 🖥️ **Systems**
 
-[![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)](#) [![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?logo=archlinux&logoColor=white)](#) [![Hyprland](https://img.shields.io/badge/Hyprland-58E1FF?logo=hyprland&logoColor=black)](#) <img src="https://omarchy.org/brand/omarchy-logo.svg" alt="Omarchy" height="16" valign="middle"> **Omarchy** [![UniFi](https://img.shields.io/badge/UniFi-0559C9?logo=ubiquiti&logoColor=white)](#)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)](#) [![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?logo=archlinux&logoColor=white)](#) [![Hyprland](https://img.shields.io/badge/Hyprland-58E1FF?logo=hyprland&logoColor=black)](#) <img src="https://omarchy.org/brand/omarchy-logo.svg" alt="Omarchy" height="12" valign="middle"> [![Omarchy](https://img.shields.io/badge/Omarchy-9ECE6A-111827)](#) [![UniFi](https://img.shields.io/badge/UniFi-0559C9?logo=ubiquiti&logoColor=white)](#)
 
 🤖 **AI-assisted development**
 
-[![Claude](https://img.shields.io/badge/Claude-D97757?logo=anthropic&logoColor=white)](#) [![OpenCode](https://img.shields.io/badge/OpenCode-2D2D2D?logoColor=white)](#) [![Pi](https://img.shields.io/badge/Pi-7C3AED?logoColor=white)](#)
+<img src="https://opencode.ai/brand/files/opencode-logo-transparent-light.svg" alt="OpenCode" height="16" valign="middle"> **OpenCode** · <img src="https://pi.dev/logo-auto.svg" alt="Pi" height="16" valign="middle"> **Pi** · [![Claude](https://img.shields.io/badge/Claude-D97757?logo=anthropic&logoColor=white)](#)
 
 ## How I build
 
