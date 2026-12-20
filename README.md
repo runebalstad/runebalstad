@@ -26,15 +26,15 @@ Linux desktop · CLI tools · OCR · Smart-home integrations
 
 ⚙️ **Data & workflow**
 
-[![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)](#) [![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)](#) [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](#) [![chezmoi](https://img.shields.io/badge/chezmoi-5B3A29?logoColor=white)](#)
+[![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)](#) [![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)](#) [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](#) <img src="https://raw.githubusercontent.com/twpayne/chezmoi/master/assets/images/logo-144px.svg" alt="chezmoi" height="16" valign="middle"> **chezmoi**
 
 🖥️ **Systems**
 
-[![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)](#) [![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?logo=archlinux&logoColor=white)](#) [![Hyprland](https://img.shields.io/badge/Hyprland-58E1FF?logo=hyprland&logoColor=black)](#) <img src="https://omarchy.org/brand/omarchy-logo.svg" alt="Omarchy" height="12" valign="middle"> [![Omarchy](https://img.shields.io/badge/Omarchy-9ECE6A-111827)](#) [![UniFi](https://img.shields.io/badge/UniFi-0559C9?logo=ubiquiti&logoColor=white)](#)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)](#) [![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?logo=archlinux&logoColor=white)](#) [![Hyprland](https://img.shields.io/badge/Hyprland-58E1FF?logo=hyprland&logoColor=black)](#) <img src="https://omarchy.org/brand/omarchy-logo.svg" alt="Omarchy" height="10" valign="middle"> **Omarchy** [![UniFi](https://img.shields.io/badge/UniFi-0559C9?logo=ubiquiti&logoColor=white)](#)
 
 🤖 **AI-assisted development**
 
-<img src="https://opencode.ai/brand/files/opencode-logo-transparent-light.svg" alt="OpenCode" height="16" valign="middle"> **OpenCode** · <img src="https://pi.dev/logo-auto.svg" alt="Pi" height="16" valign="middle"> **Pi** · [![Claude](https://img.shields.io/badge/Claude-D97757?logo=anthropic&logoColor=white)](#)
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://opencode.ai/brand/files/opencode-logo-transparent-dark.svg"><img src="https://opencode.ai/brand/files/opencode-logo-transparent-light.svg" alt="OpenCode" height="14" valign="middle"></picture> **OpenCode** · <img src="https://pi.dev/logo-auto.svg" alt="Pi" height="14" valign="middle"> **Pi** · [![Claude](https://img.shields.io/badge/Claude-D97757?logo=anthropic&logoColor=white)](#)
 
 ## How I build
 
