@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="112" height="28" viewBox="0 0 112 28" role="img" aria-label="chezmoi">
-  <rect width="112" height="28" rx="4" fill="#5B3A29"/>
-  <svg x="7" y="4" width="20" height="20" viewBox="0 0 1219 999" preserveAspectRatio="xMidYMid meet">
+<rect width="112" height="28" rx="4" fill="#5B3A29"/>
+<svg x="7" y="4" width="20" height="20" viewBox="0 0 1219 999" preserveAspectRatio="xMidYMid meet">
  <defs>
   <style type="text/css">
    <![CDATA[
@@ -23,5 +23,5 @@
   </g>
  </g>
 </svg>
-  <text x="34" y="19" fill="#fff" font-family="Verdana,DejaVu Sans,sans-serif" font-size="12" font-weight="600">chezmoi</text>
+<text x="34" y="19" fill="#fff" font-family="Verdana,DejaVu Sans,sans-serif" font-size="12" font-weight="600">chezmoi</text>
 </svg>
