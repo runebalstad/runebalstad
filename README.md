@@ -34,7 +34,7 @@ Linux desktop · CLI tools · OCR · Smart-home integrations
 
 🤖 **AI-assisted development**
 
-[![OpenCode](https://img.shields.io/badge/OpenCode-7C3AED?logo=opencode&logoColor=white)](#) [![Pi](https://img.shields.io/badge/Pi-F09082?logo=pi&logoColor=111827)](#) [![Claude](https://img.shields.io/badge/Claude-D97757?logo=anthropic&logoColor=white)](#)
+[![OpenCode](https://img.shields.io/badge/OpenCode-7C3AED?logo=opencode&logoColor=white)](#) [![Pi](https://img.shields.io/badge/Pi-22C55E?logo=pi&logoColor=111827)](#) [![Claude](https://img.shields.io/badge/Claude-D97757?logo=anthropic&logoColor=white)](#)
 
 ## How I build
 
